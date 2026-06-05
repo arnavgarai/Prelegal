@@ -1,0 +1,66 @@
+{
+  "source": "https://github.com/CommonPaper",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "templates": [
+    {
+      "name": "Mutual NDA Standard Terms",
+      "description": "Common Paper Mutual Non-Disclosure Agreement (MNDA) Standard Terms governing the exchange and protection of confidential information between two parties.",
+      "filename": "Mutual-NDA.md"
+    },
+    {
+      "name": "Mutual NDA Cover Page",
+      "description": "Common Paper Mutual Non-Disclosure Agreement Cover Page, where the parties fill in deal-specific details that incorporate the MNDA Standard Terms by reference.",
+      "filename": "Mutual-NDA-coverpage.md"
+    },
+    {
+      "name": "Cloud Service Agreement",
+      "description": "Common Paper standard Cloud Service Agreement (CSA) standard terms governing the provision and use of a cloud / SaaS product.",
+      "filename": "CSA.md"
+    },
+    {
+      "name": "Software License Agreement",
+      "description": "Common Paper standard Software License Agreement standard terms for licensing downloadable or on-premise software.",
+      "filename": "Software-License-Agreement.md"
+    },
+    {
+      "name": "Professional Services Agreement",
+      "description": "Common Paper standard Professional Services Agreement (PSA) standard terms for delivering professional services and related deliverables.",
+      "filename": "PSA.md"
+    },
+    {
+      "name": "Data Processing Agreement",
+      "description": "Common Paper standard Data Processing Agreement (DPA) covering the processing of personal data and related privacy obligations between a controller and processor.",
+      "filename": "DPA.md"
+    },
+    {
+      "name": "Service Level Agreement",
+      "description": "Common Paper standard Service Level Agreement (SLA) defining uptime commitments, support response times, and remedies such as service credits.",
+      "filename": "SLA.md"
+    },
+    {
+      "name": "Business Associate Agreement",
+      "description": "Common Paper standard Business Associate Agreement (BAA) addressing HIPAA obligations for protected health information between a covered entity and a business associate.",
+      "filename": "BAA.md"
+    },
+    {
+      "name": "Design Partner Agreement",
+      "description": "Common Paper standard Design Partner Agreement for collaborating with an early customer to develop and provide feedback on a product.",
+      "filename": "Design-Partner-Agreement.md"
+    },
+    {
+      "name": "Partnership Agreement",
+      "description": "Common Paper standard Partnership Agreement governing a commercial partnership, such as a referral or reseller relationship, between two companies.",
+      "filename": "Partnership-Agreement.md"
+    },
+    {
+      "name": "Pilot Agreement",
+      "description": "Common Paper standard Pilot Agreement for running a time-limited paid or free trial / pilot of a product.",
+      "filename": "Pilot-Agreement.md"
+    },
+    {
+      "name": "AI Addendum",
+      "description": "Common Paper standard AI Addendum supplementing an existing agreement to cover the use of AI services, including inputs and outputs.",
+      "filename": "AI-Addendum.md"
+    }
+  ]
+}
