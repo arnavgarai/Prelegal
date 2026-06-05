@@ -7,7 +7,7 @@
 Prelegal is being built out. Full documentation, setup instructions, and usage
 examples are coming soon.
 
-**Estimated completion: by 2026-06-12 (within 1 week).**
+**Estimated completion: by 2026-06-19.**
 
 ## Coming soon
 
